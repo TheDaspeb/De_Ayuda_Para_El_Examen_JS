@@ -1,0 +1,24 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Camara"
+    },
+    {
+      "id": "2",
+      "name": "Papas"
+    },
+    {
+      "id": "bb4a",
+      "name": "Cocacola"
+    },
+    {
+      "id": "03d9",
+      "name": "Chorizo"
+    },
+    {
+      "id": "7a0a",
+      "name": "vaso"
+    }
+  ]
+}

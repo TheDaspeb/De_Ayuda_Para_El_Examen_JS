@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "e0c2",
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "b7ac",
+      "email": "daniel@gmail.com",
+      "password": "daniel",
+      "role": "user"
+    }
+  ]
+}
